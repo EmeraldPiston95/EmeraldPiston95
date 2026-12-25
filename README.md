@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hello there, I'm EmeraldPiston95
 
-<!--
-**EmeraldPiston95/EmeraldPiston95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Embedded systems developer.
 
-Here are some ideas to get you started:
+> Hi all! I'm a researcher who enjoys bug bounties. Working mostly in Bash. Speaks Estonian. 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🔭 Currently building a side project that keeps growing
+- 💬 Ask me about performance
+- 🎯 Interested in databases and self-hosting
+- 📍 Based in Madrid Spain
+
+### Things I build with
+
+- Kotlin, C & Linux, C++ & Python, Elixir, Python & PyTorch
+
+### Off the clock
+
+- ⚡ My editor config is older than some of my repos.
+
+### Away from the keyboard
+
+- Into woodworking and guitar
+- Collecting hobbies faster than time
+
+### Things I'm into
+
+- databases
+- self-hosting
+- CLI design
+
+_Feel free to reach out if something here resonates._
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
